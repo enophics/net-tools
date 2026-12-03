@@ -57,7 +57,7 @@ objc2-system-configuration = "0.3.2"
 [target.'cfg(any(target_os = "linux", target_os = "android"))'.dependencies]
 netlink-packet-route = "0.33.0"
 netlink-packet-core = "0.9.0"
-netlink-proto = "0.13.0"
+netlink-proto = "0.14.1"
 netlink-sys = "0.9.0"
 
 [target.'cfg(target_os = "android")'.dependencies]
